@@ -1,0 +1,7 @@
+pandas>=3.0
+numpy>=2.5
+scikit-learn>=1.9
+scipy>=1.18
+statsmodels>=0.15
+matplotlib>=3.11
+pycontrolcharts>=0.1.2
